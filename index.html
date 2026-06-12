@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Football Card Game</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+  <main class="app">
+
+    <header class="app-header">
+
+      <h1>Football Card Game</h1>
+
+    </header>
+
+
+
+    <section class="setup panel">
+
+      <div class="team-picker">
+
+        <label>
+
+          Your team
+
+          <select id="offense-team"></select>
+
+        </label>
+
+        <label>
+
+          Opponent
+
+          <select id="defense-team"></select>
+
+        </label>
+
+        <button id="start-game" type="button">Start game</button>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="game-board">
+
+      <section class="field panel compact-panel">
+
+        <div class="score-banner" id="score-banner">
+
+          <span class="score-team"><span id="score-offense-name">A</span> <strong id="score-offense">0</strong></span>
+
+          <span class="score-dash">–</span>
+
+          <span class="score-team"><strong id="score-defense">0</strong> <span id="score-defense-name">B</span></span>
+
+        </div>
+
+        <div class="scoreboard">
+
+          <span id="clock-label">Q1 · 15:00</span>
+
+          <span id="possession-label">You on offense</span>
+
+          <span id="down-distance">1 & 10</span>
+
+          <span id="yard-line-label">Ball on the 25</span>
+
+        </div>
+
+        <div class="field-track" id="field-track">
+
+          <div class="endzone endzone-left" id="endzone-left" title="Team A endzone">A</div>
+
+          <div class="field-grass">
+
+            <div class="yard-markers" id="yard-markers"></div>
+
+            <div id="direction-arrow" class="direction-arrow">→</div>
+
+            <div id="ball-marker" class="ball">🏈</div>
+
+          </div>
+
+          <div class="endzone endzone-right" id="endzone-right" title="Team B endzone">B</div>
+
+        </div>
+
+      </section>
+
+
+
+      <section class="action-row">
+
+        <section class="result panel compact-panel">
+
+          <div class="result-body">
+
+            <div class="result-main">
+
+              <button id="next-play" type="button" disabled>Next play</button>
+
+              <div id="result" class="result-box"></div>
+
+            </div>
+
+            <div id="opponent-card-area" class="opponent-card-area"></div>
+
+          </div>
+
+        </section>
+
+
+
+        <section class="stats panel compact-panel">
+
+          <div id="team-stats" class="team-stats"></div>
+
+        </section>
+
+      </section>
+
+
+
+      <section class="play panel compact-panel">
+
+        <div id="hand" class="hand"></div>
+
+        <div id="fourth-down-picker" class="fourth-down-picker"></div>
+
+      </section>
+
+    </section>
+
+
+
+    <section class="log panel compact-panel">
+
+      <h2>Play log</h2>
+
+      <ul id="play-log"></ul>
+
+    </section>
+
+  </main>
+
+
+
+  <script src="data.js"></script>
+
+  <script src="game.js"></script>
+
+</body>
+
+</html>
+
+
